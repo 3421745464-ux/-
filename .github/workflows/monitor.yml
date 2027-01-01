@@ -20,6 +20,8 @@ jobs:
         env:
           QQ_EMAIL: ${{ secrets.QQ_EMAIL }}
           QQ_AUTH_CODE: ${{ secrets.QQ_AUTH_CODE }}
+          SYMBOL: ${{ vars.SYMBOL }}
+          INTERVAL: ${{ vars.INTERVAL }}
           FORCE: ${{ github.event_name == 'workflow_dispatch' }}
       - name: save state
         run: |
